@@ -1,0 +1,83 @@
+{
+  "dataset": "ZuCo",
+  "held_out": 56,
+  "reference_words": 1191,
+  "split": "sentence",
+  "data_sha256": "b8b5569aecfe7df3c31966d779432d4b7e087a23ebba1ecb57a4abf62f3ddd90",
+  "epoch": 2,
+  "training_condition": "signal",
+  "max_tokens": 48,
+  "batch": 28,
+  "device": "cpu",
+  "metrics": {
+    "signal": {
+      "wer": 1.913518052057095,
+      "exact": 0.0,
+      "bleu": 0.7460832260584341,
+      "chrf": 18.142524704324863,
+      "distinct_outputs": 12,
+      "empty_outputs": 0,
+      "bleu_signature": "nrefs:1|case:mixed|eff:yes|tok:13a|smooth:exp|version:2.6.0",
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0"
+    },
+    "zero": {
+      "wer": 1.8916876574307304,
+      "exact": 0.0,
+      "bleu": 0.4493778676981636,
+      "chrf": 18.01581744306566,
+      "distinct_outputs": 6,
+      "empty_outputs": 0,
+      "bleu_signature": "nrefs:1|case:mixed|eff:yes|tok:13a|smooth:exp|version:2.6.0",
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0"
+    },
+    "noise": {
+      "wer": 1.926112510495382,
+      "exact": 0.0,
+      "bleu": 0.7567046352896997,
+      "chrf": 18.39529118953421,
+      "distinct_outputs": 9,
+      "empty_outputs": 0,
+      "bleu_signature": "nrefs:1|case:mixed|eff:yes|tok:13a|smooth:exp|version:2.6.0",
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0"
+    },
+    "shuffled": {
+      "wer": 1.9210747271200672,
+      "exact": 0.0,
+      "bleu": 0.8977047921521837,
+      "chrf": 18.179127739233948,
+      "distinct_outputs": 18,
+      "empty_outputs": 0,
+      "bleu_signature": "nrefs:1|case:mixed|eff:yes|tok:13a|smooth:exp|version:2.6.0",
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0"
+    }
+  },
+  "comparisons": {
+    "zero": {
+      "gain_pp": -2.1830394626364398,
+      "units": 50,
+      "ci95_pp": [
+        -4.680915650200218,
+        0.1710533236797471
+      ],
+      "changed_predictions": 56
+    },
+    "noise": {
+      "gain_pp": 1.2594458438287153,
+      "units": 50,
+      "ci95_pp": [
+        -0.17703464692717105,
+        2.82213313684596
+      ],
+      "changed_predictions": 50
+    },
+    "shuffled": {
+      "gain_pp": 0.7556675062972292,
+      "units": 50,
+      "ci95_pp": [
+        -0.08711181446145053,
+        1.7947481630892765
+      ],
+      "changed_predictions": 19
+    }
+  }
+}

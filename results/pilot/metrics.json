@@ -1,0 +1,83 @@
+{
+  "dataset": "ZuCo",
+  "held_out": 56,
+  "reference_words": 1191,
+  "split": "sentence",
+  "data_sha256": "b8b5569aecfe7df3c31966d779432d4b7e087a23ebba1ecb57a4abf62f3ddd90",
+  "epoch": 6,
+  "training_condition": "signal",
+  "max_tokens": 48,
+  "batch": 8,
+  "device": "cpu",
+  "metrics": {
+    "signal": {
+      "wer": 0.9907640638119227,
+      "exact": 0.0,
+      "bleu": 1.2792721042767272,
+      "chrf": 10.143238154233483,
+      "distinct_outputs": 1,
+      "empty_outputs": 0,
+      "bleu_signature": "nrefs:1|case:mixed|eff:yes|tok:13a|smooth:exp|version:2.6.0",
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0"
+    },
+    "zero": {
+      "wer": 0.9907640638119227,
+      "exact": 0.0,
+      "bleu": 1.2792721042767272,
+      "chrf": 10.143238154233483,
+      "distinct_outputs": 1,
+      "empty_outputs": 0,
+      "bleu_signature": "nrefs:1|case:mixed|eff:yes|tok:13a|smooth:exp|version:2.6.0",
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0"
+    },
+    "noise": {
+      "wer": 0.9907640638119227,
+      "exact": 0.0,
+      "bleu": 1.2792721042767272,
+      "chrf": 10.143238154233483,
+      "distinct_outputs": 1,
+      "empty_outputs": 0,
+      "bleu_signature": "nrefs:1|case:mixed|eff:yes|tok:13a|smooth:exp|version:2.6.0",
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0"
+    },
+    "shuffled": {
+      "wer": 0.9907640638119227,
+      "exact": 0.0,
+      "bleu": 1.2792721042767272,
+      "chrf": 10.143238154233483,
+      "distinct_outputs": 1,
+      "empty_outputs": 0,
+      "bleu_signature": "nrefs:1|case:mixed|eff:yes|tok:13a|smooth:exp|version:2.6.0",
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0"
+    }
+  },
+  "comparisons": {
+    "zero": {
+      "gain_pp": 0.0,
+      "units": 50,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "changed_predictions": 0
+    },
+    "noise": {
+      "gain_pp": 0.0,
+      "units": 50,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "changed_predictions": 0
+    },
+    "shuffled": {
+      "gain_pp": 0.0,
+      "units": 50,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "changed_predictions": 0
+    }
+  }
+}

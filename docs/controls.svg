@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+<title id="title">Word error rate of each control minus word error rate with EEG</title>
+<desc id="desc">Paired results for the frozen BART pilot. All confidence intervals include zero.</desc>
+<rect width="1000" height="330" rx="14" fill="#f5f8fb"/>
+<g font-family="system-ui, sans-serif" fill="#192e47">
+<text x="34" y="42" font-size="24" font-weight="700">Did the EEG reduce word errors?</text>
+<text x="34" y="71" font-size="16" fill="#415972">Frozen BART · 56 trials · 50 sentence groups · paired 95% bootstrap intervals</text>
+<g font-size="15" fill="#415972"><text x="34" y="110">Control</text>
+<text x="215" y="110">Control better</text><text x="701" text-anchor="end" y="110">EEG better</text>
+<text x="761" y="110">Difference in % points</text></g>
+<path d="M215 122 V276" stroke="#d9e2eb"/>
+<text x="215" y="302" text-anchor="middle" font-size="15">-5</text>
+<path d="M269 122 V276" stroke="#d9e2eb"/>
+<text x="269" y="302" text-anchor="middle" font-size="15">-4</text>
+<path d="M323 122 V276" stroke="#d9e2eb"/>
+<text x="323" y="302" text-anchor="middle" font-size="15">-3</text>
+<path d="M377 122 V276" stroke="#d9e2eb"/>
+<text x="377" y="302" text-anchor="middle" font-size="15">-2</text>
+<path d="M431 122 V276" stroke="#d9e2eb"/>
+<text x="431" y="302" text-anchor="middle" font-size="15">-1</text>
+<path d="M485 122 V276" stroke="#364c63"/>
+<text x="485" y="302" text-anchor="middle" font-size="15">0</text>
+<path d="M539 122 V276" stroke="#d9e2eb"/>
+<text x="539" y="302" text-anchor="middle" font-size="15">1</text>
+<path d="M593 122 V276" stroke="#d9e2eb"/>
+<text x="593" y="302" text-anchor="middle" font-size="15">2</text>
+<path d="M647 122 V276" stroke="#d9e2eb"/>
+<text x="647" y="302" text-anchor="middle" font-size="15">3</text>
+<path d="M701 122 V276" stroke="#d9e2eb"/>
+<text x="701" y="302" text-anchor="middle" font-size="15">4</text>
+<text x="34" y="156" font-size="17" font-weight="600">Zeros</text>
+<path d="M232.23 150 H494.24" stroke="#027873" stroke-width="4" stroke-linecap="round"/>
+<circle cx="367.12" cy="150" r="8" fill="#027873" stroke="white" stroke-width="2"/>
+<text x="761" y="156" font-size="16">-2.18 [-4.68, 0.17]</text>
+<text x="34" y="206" font-size="17" font-weight="600">Gaussian noise</text>
+<path d="M475.44 200 H637.40" stroke="#027873" stroke-width="4" stroke-linecap="round"/>
+<circle cx="553.01" cy="200" r="8" fill="#027873" stroke="white" stroke-width="2"/>
+<text x="761" y="206" font-size="16">+1.26 [-0.18, 2.82]</text>
+<text x="34" y="256" font-size="17" font-weight="600">Shuffled order</text>
+<path d="M480.30 250 H581.92" stroke="#027873" stroke-width="4" stroke-linecap="round"/>
+<circle cx="525.81" cy="250" r="8" fill="#027873" stroke="white" stroke-width="2"/>
+<text x="761" y="256" font-size="16">+0.76 [-0.09, 1.79]</text>
+</g></svg>
